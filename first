@@ -1,5 +1,9 @@
 #include <stdio.h>
+int a, b = 0;
 int main() {
     printf("Hello, World!\n");
     return 0;
 }
+
+
+
